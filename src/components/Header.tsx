@@ -9,7 +9,6 @@ import { siteConfig } from "@/lib/data";
 const navLinks = [
   { href: "#about", label: "Обо мне" },
   { href: "#services", label: "Услуги" },
-  { href: "#properties", label: "Объекты" },
   { href: "#stories", label: "Истории успеха" },
   { href: "#contact", label: "Контакты" },
 ];
